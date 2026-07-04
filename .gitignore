@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+credentials.json
+client_secret*.json
+
+.DS_Store
